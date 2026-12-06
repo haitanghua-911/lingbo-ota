@@ -1,9 +1,9 @@
 {
   "home": "https://mlb-purchased-demonstrate-marsh.trycloudflare.com",
   "updates": "https://mlb-purchased-demonstrate-marsh.trycloudflare.com/updates/manifest",
-  "version": "1.9.1",
-  "versionCode": 11,
+  "version": "1.9.2",
+  "versionCode": 12,
   "apk": "https://mlb-purchased-demonstrate-marsh.trycloudflare.com/app.apk",
-  "notes": "商品可以自己传图；全新的设置与隐私页；热更新改走固定入口。",
-  "updatedAt": "2026-12-06T14:10:00+08:00"
+  "notes": "新增问题反馈与后台处理；商品可自己传图；设置与隐私页；热更新走固定入口。",
+  "updatedAt": "2026-12-06T14:55:00+08:00"
 }
